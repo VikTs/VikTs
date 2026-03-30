@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Viktoriia Tsukan profile views](https://u8views.com/api/v1/github/profiles/40521085/views/day-week-month-total-count.svg)](https://u8views.com/github/VikTs)
+
 <!--
 **VikTs/VikTs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
