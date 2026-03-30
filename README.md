@@ -1,4 +1,3 @@
-## Hi there 👋
 
 [![Viktoriia Tsukan profile views](https://u8views.com/api/v1/github/profiles/40521085/views/day-week-month-total-count.svg)](https://u8views.com/github/VikTs)
 
